@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../01Demo_CSharp_Net/01Demo_CSharp_Net.csproj" Id="e7fe2d05-08d8-4b17-a292-06e4ae6e1631" />
+  <Project Path="../ConsoleApp1/InheritenceType1.csproj" Id="ea7a09fc-fac7-4169-85f6-08a4c045cfa0" />
+  <Project Path="inheritance_Virtual/inheritance_Virtual.csproj" Id="f742003e-62bc-4228-9789-2b4064941d8e" />
+  <Project Path="InheritenceDemo/InheritenceDemo.csproj" />
+  <Project Path="InheritenceSimple/InheritenceSimple.csproj" Id="f536e2ee-294a-4fd7-980a-6cfd7d788697" />
+  <Project Path="MyFirst/MyFirst.csproj" Id="33dd61ab-978d-42c3-aa31-b671225e1375" />
+</Solution>
