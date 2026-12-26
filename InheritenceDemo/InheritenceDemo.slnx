@@ -1,6 +1,8 @@
 <Solution>
   <Project Path="../01Demo_CSharp_Net/01Demo_CSharp_Net.csproj" Id="e7fe2d05-08d8-4b17-a292-06e4ae6e1631" />
+  <Project Path="../08_Demo_Logger_DotNet/08_Demo_Logger_DotNet.csproj" Id="44ea5b1c-dd97-456f-be36-114074523839" />
   <Project Path="../ConsoleApp1/InheritenceType1.csproj" Id="ea7a09fc-fac7-4169-85f6-08a4c045cfa0" />
+  <Project Path="02Demo_CoreDotNet_Template/02Demo_CoreDotNet_Template.csproj" Id="c0085fb3-6eb3-4b2a-bfa0-9bb8c3aa4bcd" />
   <Project Path="inheritance_Virtual/inheritance_Virtual.csproj" Id="f742003e-62bc-4228-9789-2b4064941d8e" />
   <Project Path="InheritenceDemo/InheritenceDemo.csproj" />
   <Project Path="InheritenceSimple/InheritenceSimple.csproj" Id="f536e2ee-294a-4fd7-980a-6cfd7d788697" />
