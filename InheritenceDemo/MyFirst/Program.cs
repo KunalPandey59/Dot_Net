@@ -1,4 +1,6 @@
-﻿namespace MyFirst
+using System;
+
+namespace MyFirst
 {
     internal class Program
     {
@@ -8,14 +10,11 @@
         }
     }
 
-    public  class Person
+    public class Person
     {
         public virtual void Show()
         {
             Console.WriteLine("Person Class");
         }
     }
-
-
-    public override void Show
 }
