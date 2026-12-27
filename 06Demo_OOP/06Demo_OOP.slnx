@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../04Demo_Inheritence_OOP/04Demo_Inheritence_OOP.csproj" Id="7ee8b71e-ae3b-43ac-af62-25450a574033" />
+  <Project Path="../06Demo_OOPConcept/06Demo_OOPConcept.csproj" Id="3cc276db-a915-4d1b-bf1e-119ae39398e1" />
+  <Project Path="01_Demo/01_Demo.csproj" Id="0066087c-3ea3-4b21-b599-27339dc8e94b" />
+  <Project Path="06Demo_OOP/06Demo_OOP.csproj" />
+  <Project Path="07Demo_OOP/07Demo_OOP.csproj" Id="c670057c-4311-457a-ba97-3c520dbb8f21" />
+  <Project Path="09Demo_Property/09Demo_Property.csproj" Id="324082b0-a9cd-470b-8cc4-dc6c45ad42de" />
+  <Project Path="10Demo_CMathLib/10Demo_CMathLib.csproj" Id="1cb4f577-2053-4609-ae21-bae3efa8f605" />
+</Solution>
