@@ -89,6 +89,34 @@ namespace _40Demo_DisConnected
 
             #endregion
 
+            #region Insert Query
+            Console.WriteLine("Enter Id: ");
+            int id = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Enter Name: ");
+            string nm = Console.ReadLine();
+            Console.WriteLine("Enter Address: ");
+            string add = Console.ReadLine();
+
+            DataRow newRow = dt.NewRow();
+
+            newRow["Id"] = id;
+            newRow["Name"] = nm;
+            newRow["Address"] = add;
+
+            // by observing this dotnet datatable ka rows ka collection- we need to generate - insert query at back end
+            dt.Rows.Add(newRow);
+
+            // because of this  --> dt.Rows.Add(newRow); --> It observes the dt collection, generates insert query, opens the connection , fires the query and last closes the connection 
+            da.Update(dt);
+
+            foreach (DataRow row in dt.Rows)
+            {
+                Console.WriteLine($"Id: {row["Id"]}, Name: {row["Name"]}, Address: {row["Address"]}");
+            }
+
+            #endregion
+
+
             #region Update Query
 
             Console.WriteLine("Enter id of emp to be updated : ");
@@ -110,16 +138,16 @@ namespace _40Demo_DisConnected
 
             #region Delete Query
 
-            Console.WriteLine("Enter id of emp to be deleted : ");
-            int idToBeDeleted = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine("Enter id of emp to be deleted : ");
+            //int idToBeDeleted = Convert.ToInt32(Console.ReadLine());
 
-            // This is just a reference pointer to the already exisited Rows Collection
-            DataRow rowToBeDeleted = dt.Rows.Find(idToBeDeleted);
+            //// This is just a reference pointer to the already exisited Rows Collection
+            //DataRow rowToBeDeleted = dt.Rows.Find(idToBeDeleted);
 
-            rowToBeDeleted.Delete();
+            //rowToBeDeleted.Delete();
 
-            // gegerate delete query by observing the collection ka changed values.
-            da.Update(dt); // delete query
+            //// gegerate delete query by observing the collection ka changed values.
+            //da.Update(dt); // delete query
 
             #endregion
 
